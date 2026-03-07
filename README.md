@@ -42,11 +42,8 @@ Um aplicativo móvel nativo desenvolvido para a plataforma Android que demonstra
 
 ## 👨‍💻 Desenvolvedor
 
-**Richard Esley Silva Oliveira**
+**Richard Oliveira**
 
 * **Portfólio Profissional:** https://certificates-richard-oliveira.vercel.app
 * **GitHub:** https://github.com/RDEsley
 * **LinkedIn:** https://www.linkedin.com/in/richardesley/
-
----
-Este projeto está sob a licença MIT.
