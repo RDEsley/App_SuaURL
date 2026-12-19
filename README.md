@@ -17,6 +17,12 @@
 
 ---
 
+> ![Estudo](https://img.shields.io/badge/📚-Projeto%20de%20Estudo-8957e5?style=for-the-badge)
+>
+> Feito no curso de desenvolvimento Android da DIO para praticar a abertura de URLs com Intents. Não é um produto em produção: o objetivo é registrar o aprendizado.
+
+---
+
 ## 📌 Sobre o Projeto
 
 O **App_SuaURL** é um aplicativo Android nativo desenvolvido em Java com o objetivo de exemplificar o uso de **Intents Implícitas** para abrir links em navegadores externos (por exemplo, Chrome, Firefox). O projeto mostra como capturar uma URL fornecida pelo usuário, validar e disparar uma Intent para redirecionar o usuário ao navegador padrão do dispositivo.
@@ -90,10 +96,6 @@ App_SuaURL/
 
 ---
 
-## 📸 Preview
-
-> 🌐 App que demonstra Intents Implícitas — abertura de URLs no navegador padrão.
-
 ---
 
 ## 📚 Aprendizados
@@ -111,28 +113,15 @@ Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE) par
 
 ---
 
-## 👨‍💻 Desenvolvedor
-
 <div align="center">
 
-<img src="https://github.com/RDEsley.png" width="100" style="border-radius:50%" alt="Richard Esley"/>
+<a href="https://github.com/RDEsley"><img src="https://github.com/RDEsley.png?size=200" width="100" alt="Richard Oliveira"></a>
 
-**Richard Esley**
+**Richard Oliveira**<br>
+Full Stack Developer · Fundador da [Fate Eight Tech](https://fateeight.com.br)
 
-*Desenvolvedor Android | Apaixonado por tecnologia e boas interfaces*
+[GitHub](https://github.com/RDEsley) · [LinkedIn](https://linkedin.com/in/richardesley) · [Portfólio](https://richardesley.dev)
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-25D366?style=for-the-badge&logo=vercel&logoColor=white)](https://certificates-richard-oliveira.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RDEsley)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/richardesley/)
-
-</div>
-
----
-
-<div align="center">
-
-⭐ **Se este projeto te ajudou, deixe uma estrela!** ⭐
-
-*Feito com 💚 e muito código Java*
+<sub>Feito em Brasília, DF</sub>
 
 </div>
